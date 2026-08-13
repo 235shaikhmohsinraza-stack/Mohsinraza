@@ -313,16 +313,20 @@
       <a class="clink" href="https://www.linkedin.com/in/mohsin-raza-1100003a0" target="_blank" rel="noreferrer"><span class="cicon glass">in</span>linkedin.com/in/mohsin-raza-1100003a0</a>
       <a class="clink" href="https://github.com/shaikhmohsinraza111-dotcom" target="_blank" rel="noreferrer"><span class="cicon glass">gh</span>github.com/shaikhmohsinraza111-dotcom</a>
     </div>
-    <form class="glass" onsubmit="event.preventDefault();document.getElementById('sentMsg').style.display='block';">
-      <label>Name</label>
-      <input required placeholder="Your name" />
-      <label>Email</label>
-      <input required type="email" placeholder="you@example.com" />
-      <label>Message</label>
-      <textarea required rows="4" placeholder="Say hello..."></textarea>
-      <button class="submit" type="submit">Send Message</button>
-      <p id="sentMsg" style="display:none;text-align:center;font-size:12px;color:var(--teal);margin-top:12px;">Message ready — connect a backend or mailto to send.</p>
-    </form>
+    <form class="glass" action="https://formspree.io/f/xvkpr1ea" method="POST">
+
+  <label>Name</label>
+  <input required name="name" placeholder="Your name" />
+
+  <label>Email</label>
+  <input required type="email" name="email" placeholder="you@example.com" />
+
+  <label>Message</label>
+  <textarea required name="message" rows="4" placeholder="Say hello..."></textarea>
+
+  <button class="submit" type="submit">Send Message</button>
+
+</form>
   </div>
 </section>
 
